@@ -1,7 +1,8 @@
 ---
 title: Out of the box instrumentation
 weight: 40
-cSpell:ignore: autoconfigurations autoconfigures webflux webmvc
+# prettier-ignore
+cSpell:ignore: autoconfigurations autoconfigures restclient springframework webflux webmvc
 ---
 
 <!-- markdownlint-disable blanks-around-fences -->
@@ -258,7 +259,9 @@ supported for spring web versions 3.1+. To learn more about the OpenTelemetry
 `RestTemplate` interceptor, see
 [opentelemetry-spring-web-3.1](https://github.com/open-telemetry/opentelemetry-java-instrumentation/tree/main/instrumentation/spring/spring-web/spring-web-3.1/library).
 
-The following ways of creating a `RestTemplate` are supported:
+The following ways of creating a `RestTemplate` are supported. The
+`RestTemplateBuilder` example uses the Spring Boot 2 and 3 package. For Spring
+Boot 4, import `org.springframework.boot.restclient.RestTemplateBuilder`.
 
 <!-- prettier-ignore-start -->
 <?code-excerpt "src/main/java/otel/RestTemplateConfig.java"?>

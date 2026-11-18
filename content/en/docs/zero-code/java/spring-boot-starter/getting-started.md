@@ -11,11 +11,16 @@ cSpell:ignore: springboot
 
 ## Compatibility
 
-The OpenTelemetry Spring Boot starter works with Spring Boot 2.6+ and 3.1+, and
-Spring Boot native image applications. The
+The OpenTelemetry Spring Boot starter works with Spring Boot 2.6+, 3.1+, and
+4.x, as well as Spring Boot native image applications. The
 [opentelemetry-java-examples/spring-native](https://github.com/open-telemetry/opentelemetry-java-examples/tree/main/spring-native)
 repository contains an example of a Spring Boot Native image application
 instrumented using the OpenTelemetry Spring Boot starter.
+
+Spring Boot 4 support was added in starter version 2.23.0. Support for
+`RestClient` instrumentation on Spring Boot 4 was added in 2.24.0. Version
+2.27.0 fixes a Micrometer bridge startup failure when the Spring Boot Actuator
+metrics module is absent.
 
 ## Dependency management
 

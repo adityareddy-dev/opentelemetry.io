@@ -1,6 +1,7 @@
 ---
 title: Annotations
 weight: 50
+cSpell:ignore: aspectj
 ---
 
 <!-- markdownlint-disable blanks-around-fences -->
@@ -85,8 +86,9 @@ tab panes.
 
 {{% alert title="Note" %}}
 
-To be able to use the OpenTelemetry annotations, you have to add the Spring Boot
-Starter AOP dependency to your project:
+To use the OpenTelemetry annotations with Spring Boot 2 or 3, add
+`spring-boot-starter-aop` as shown below. For Spring Boot 4, use
+`spring-boot-starter-aspectj`.
 
 {{< tabpane text=true >}} {{% tab header="Maven (`pom.xml`)" lang=Maven %}}
 
